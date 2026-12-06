@@ -30,4 +30,4 @@ Flat-to-rich 2D comic illustration, bold even-weight ink outlines, cel shading, 
 Only export 3000×3000 sRGB PNG for the selected DSP cover. Dropbox target `/V3NJA/Spotify-gallery-and-banner/FEVER-DSP-3000/`; account is over quota, so do not attempt upload.
 
 ## Current selected pencil-style direction (Dec 2026)
-For the selected floating-pastel cover, preserve the uploaded illustration and title as-is. Artist names are separate dark, slightly slanted text with no backing shape: `BIL!ON VIBEZ` at bottom-left and `V3NJA` at bottom-right, with no “ft.”. The selected final is `fever-floating-pastel-final.png` (3000×3000 sRGB); the `pencil-variant-*.png` files are 1024px drafts and have no artist-name marks.
+For the selected floating-pastel cover, preserve the uploaded illustration and title as-is. Artist names are separate dark, slightly slanted, rough pencil-sketched lettering with no backing shape: `BIL!ON VIBEZ` at bottom-left and `V3NJA` at bottom-right, with no “ft.”. The selected final is `fever-floating-pastel-final.png` (3000×3000 sRGB); the `pencil-variant-*.png` files are 1024px drafts and have no artist-name marks.
